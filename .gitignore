@@ -1,0 +1,10 @@
+# artefatos locais / arquivos grandes
+*.rar
+*.zip
+
+# pastas de materiais extraídos
+extras/
+
+# arquivos do sistema
+.DS_Store
+Thumbs.db
